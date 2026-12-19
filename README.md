@@ -9,10 +9,22 @@ Write a C program to read 3 characters one by one and print the characters in a 
 3.	Print the characters in reverse order using the printf function.
 4.	End the program.
 
-## PROGRAM:
+## PROGRAM:#include <stdio.h>
+
+int main() {
+char firstChar, secondChar, thirdChar;
+
+scanf(" %c", &firstChar);
+scanf(" %c", &secondChar);
+scanf(" %c", &thirdChar);
+
+printf("%c %c %c\n", thirdChar, secondChar, firstChar);
+
+return 0;
+ }
 
 ## OUTPUT:
-
+https://github.com/user-attachments/assets/4e2563d8-135c-4d4d-9f37-8a6964316151
 
 
 
@@ -45,9 +57,23 @@ Write a C program to read A values and check whether A is positive number or not
 5.	Otherwise, print a message indicating that it's not a positive number.
 6.End the program.
 
-# PROGRAM:
+# PROGRAM:#include <stdio.h>
 
-# OUTPUT:
+int main() {
+int a;
+
+scanf("%d", &a);
+
+if (a > 0) {
+    printf("Positive number\n");
+} else {
+    printf("Not a positive number\n");
+}
+
+return 0;
+}
+
+# OUTPUT:https://github.com/user-attachments/assets/62060662-82ea-4cdb-a6d7-4af421c6405f
 
 
 
@@ -79,13 +105,26 @@ Write a program to find minimum between two fraction numbers using conditional o
 6.	Use the conditional (ternary) operator to compare the decimal values and store the minimum value in the result variable.
 7.	Print the minimum value.
 
-## PROGRAM:
+## PROGRAM:#include <stdio.h>
+
+int main() {
+    int num1, denom1, num2, denom2;
+    float fraction1, fraction2, minFraction;
+    scanf("%d %d", &num1, &denom1);
+    scanf("%d %d", &num2, &denom2);
+    fraction1 = (float) num1 / denom1;
+    fraction2 = (float) num2 / denom2;
+    printf("Fraction 1: %d/%d = %.4f\n", num1, denom1, fraction1);
+    printf("Fraction 2: %d/%d = %.4f\n", num2, denom2, fraction2);
+    minFraction = (fraction1 < fraction2) ? fraction1 : fraction2;
+    printf("Minimum fraction value: %.4f\n", minFraction);
+    return 0;
+}
+
+
 
 ## OUTPUT:
-
-
-
-
+https://github.com/user-attachments/assets/9a1cc984-68e0-4d54-bb4e-be1504be231c
 
 
 
@@ -110,10 +149,24 @@ Write a C program to check whether the input value is equal to 1 using simple if
 5.	Otherwise, print a message indicating that it's not equal to 1.
 6.	End the program.
 
-## PROGRAM:
+## PROGRAM:#include <stdio.h>
+
+int main() {
+int inputValue;
+
+scanf("%d", &inputValue);
+
+if (inputValue == 1) {
+    printf("Input is equal to 1\n");
+} else {
+    printf("Input is not equal to 1\n");
+}
+
+return 0;
+}
 
 ## OUTPUT:
-
+https://github.com/user-attachments/assets/9d4a2491-26a5-4e3f-9ee9-822adea1d9af
 
 
 
@@ -146,9 +199,40 @@ b.	Else if percentage >= 48: Print “Division = Second”
 c.	Else if percentage >= 36: Print “Division = Pass”
 9.	Else: Print “Division = Fail”
 10.	End
-## PROGRAM:
+## PROGRAM: #include <stdio.h>
 
-## OUTPUT:
+int main() {
+int mark1, mark2, mark3;
+float total, percentage;
+
+scanf("%d", &mark1);
+scanf("%d", &mark2);
+scanf("%d", &mark3);
+
+total = mark1 + mark2 + mark3;
+percentage = total / 3;
+
+printf("%.2f\n", total);
+printf("%.2f\n", percentage);
+
+if (mark1 >= 40 && mark2 >= 40 && mark3 >= 40) {
+    if (percentage >= 60) {
+        printf("Division = First\n");
+    } else if (percentage >= 48) {
+        printf("Division = Second\n");
+    } else if (percentage >= 36) {
+        printf("Division = Pass\n");
+    } else {
+        printf("Division = Fail\n");
+    }
+} else {
+    printf("Division = Fail\n");
+}
+
+return 0;
+}
+
+## OUTPUT:https://github.com/user-attachments/assets/25750701-3762-4418-85d5-59028633c844
 
 ## RESULT:
 The program successfully takes three subject marks, calculates the total and percentage, and correctly determines the division based on predefined grading logic.
